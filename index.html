@@ -79,7 +79,7 @@
     <hr>
 <h3 id="Introduction">Introduction</h3>
     </p>
-  <p id="Introduction" class="ex1">
+  <p id="Introduction1" class="ex1">
   <pre>
     The average microturbine running at its maximum of 900C inlet temperature will run at a 26% efficiency level and will have a compressor that absorbs around 68% 
     of the turbine power produced and even as the power output decreases the compressors energy usage remains constant so it becomes even less efficient(MacDonald, 2014) 
@@ -94,7 +94,7 @@
     <hr>
     <h3 id="Analysisanddiscussion">Analysis and discussion</h3>
     </p>
-  <p id="Analysisanddiscussion" class="ex1">
+  <p id="Analysisanddiscussion1" class="ex1">
   <pre>
     The Brayton cycle is when air gets compressed in the compressor goes into the combustion chamber and is heated by fuel and expands through the turbine which extracts power to work the 
     compressor and the rest of the power usually only 32% exits through the exhaust nozzle to create thrust. The purpose of the fuel is to increase the compressed air’s energy and expansion 
@@ -122,7 +122,7 @@
     methods could be
     <body>
       <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
-      <div id="chart_div"></div>
+      <div id="chart_div" style="width: 600px; height: 400px;"></div>
       <script type="text/javascript">
         google.charts.load("current",{"packages":["corechart"]})
         google.charts.setOnLoadCallback(drawChart);
@@ -130,8 +130,8 @@
       function drawChart() {
         var data = google.visualization.arrayToDataTable([
           ["Power Used", "Percentage"],
-          ["Compressor",68],
-          ["Thrust",32]
+          ["Compressor", 68],
+          ["Thrust", 32]
         ]);
         var options = {
           title: "% of power used in microturbine",
@@ -229,8 +229,8 @@
       // Function to calculate and display total word count from selected sections
       function displayTotalWordCount() {
         // Calculate word count for each section and accumulate the total
-        const IntroductionCount = displayWordCount("Introduction");
-        const AnalysisCount = displayWordCount("Analysisanddiscussion");
+        const IntroductionCount = displayWordCount("Introduction1");
+        const AnalysisCount = displayWordCount("Analysisanddiscussion1");
         // Calculate the sum of all selected sections
         const totalWordCount = IntroductionCount + AnalysisCount;
         // Display the total word count
